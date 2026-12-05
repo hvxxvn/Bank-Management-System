@@ -1,0 +1,6 @@
+C:\Bank-Management-System-Fixed\BankDataAccessLayer\bin\Release\BankDataAccessLayer.dll
+C:\Bank-Management-System-Fixed\BankDataAccessLayer\bin\Release\BankDataAccessLayer.pdb
+C:\Bank-Management-System-Fixed\BankDataAccessLayer\obj\Release\BankDataAccessLayer.csproj.AssemblyReference.cache
+C:\Bank-Management-System-Fixed\BankDataAccessLayer\obj\Release\BankDataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Bank-Management-System-Fixed\BankDataAccessLayer\obj\Release\BankDataAccessLayer.dll
+C:\Bank-Management-System-Fixed\BankDataAccessLayer\obj\Release\BankDataAccessLayer.pdb
